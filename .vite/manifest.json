@@ -1,6 +1,6 @@
 {
-  "_Box.2UxG87v0.js": {
-    "file": "_astro/Box.2UxG87v0.js",
+  "_Box._KHbHE-B.js": {
+    "file": "_astro/Box._KHbHE-B.js",
     "name": "Box",
     "imports": [
       "_web.DN8vl-Dc.js"
@@ -30,13 +30,13 @@
     "name": "web"
   },
   "common/components/ContactFormImpl.tsx": {
-    "file": "_astro/ContactFormImpl.iWrhcgmb.js",
+    "file": "_astro/ContactFormImpl.Bo6sv8DG.js",
     "name": "ContactFormImpl",
     "src": "common/components/ContactFormImpl.tsx",
     "isEntry": true,
     "imports": [
       "_web.DN8vl-Dc.js",
-      "_Box.2UxG87v0.js",
+      "_Box._KHbHE-B.js",
       "_utils.DZkG7jLM.js"
     ]
   },
@@ -73,14 +73,14 @@
     ]
   },
   "spieltage.ch/components/anmeldung/pages/MyRegistrationPage.tsx": {
-    "file": "_astro/MyRegistrationPage.BT7Kx4iG.js",
+    "file": "_astro/MyRegistrationPage.Cn2_7VMQ.js",
     "name": "MyRegistrationPage",
     "src": "spieltage.ch/components/anmeldung/pages/MyRegistrationPage.tsx",
     "isEntry": true,
     "imports": [
       "_rolldown-runtime.Dl_DZoUm.js",
       "_web.DN8vl-Dc.js",
-      "_Box.2UxG87v0.js",
+      "_Box._KHbHE-B.js",
       "_reactivity.CMA3qE8h.js",
       "_utils.DZkG7jLM.js"
     ],
