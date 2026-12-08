@@ -47,13 +47,13 @@
     "isEntry": true
   },
   "common/layouts/BaseLayout.astro?astro&type=script&index=1&lang.ts": {
-    "file": "_astro/BaseLayout.astro_astro_type_script_index_1_lang.D8P1xaCN.js",
+    "file": "_astro/BaseLayout.astro_astro_type_script_index_1_lang.udGI6gcZ.js",
     "name": "BaseLayout.astro_astro_type_script_index_1_lang",
     "src": "common/layouts/BaseLayout.astro?astro&type=script&index=1&lang.ts",
     "isEntry": true
   },
   "common/registration/Registration.tsx": {
-    "file": "_astro/Registration.DTxTyR8m.js",
+    "file": "_astro/Registration.BKTgYC6N.js",
     "name": "Registration",
     "src": "common/registration/Registration.tsx",
     "isEntry": true,
@@ -73,7 +73,7 @@
     ]
   },
   "spieltage.ch/components/anmeldung/pages/MyRegistrationPage.tsx": {
-    "file": "_astro/MyRegistrationPage.hrIhdtKk.js",
+    "file": "_astro/MyRegistrationPage.DPZmvp0O.js",
     "name": "MyRegistrationPage",
     "src": "spieltage.ch/components/anmeldung/pages/MyRegistrationPage.tsx",
     "isEntry": true,
